@@ -9,6 +9,7 @@ namespace WebApplication30.Controllers
         private string _connectionString= @"Data Source=.\sqlexpress;Initial Catalog=Carlist;Integrated Security=True;TrustServerCertificate=true;";
         public IActionResult Index()
         {
+            //look
             var manager = new ManagerClass(_connectionString);
             var cvm = new CarsViewModel();
             cvm.Cars = manager.GetCars();
