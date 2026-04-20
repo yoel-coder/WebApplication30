@@ -1,0 +1,44 @@
+﻿@model CarsViewModel
+
+
+<div class="row">
+    <div class="col-md-12">
+        <table class=" table table-bordered table-hover table-striped">
+            <thead>
+                <tr>
+                    <th>Make</th>
+                    <th>Model</th>
+                    <th>Year
+                    <a class="btn btn-dark" href="/home/YearSort1">sort newer first </a>
+                    </th>
+                    <th>Price</th>
+                    <th>Cartype</th>
+                    <th>Leather Seats</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (Car car in Model.Cars)
+              
+                    {
+                        <tr>
+                            <td>@car.Make</td>
+                            <td>@car.Model</td>
+                            <td>@car.Year</td>
+                          <td>@car.Price.ToString("c")</td>
+                        <td>@car.CarType</td>
+                        <td><i style="font-size:30px" class="@(car.LeatherSeats ? "bi bi-check" : "bi bi-x")"></i></td>
+                           
+
+
+                    </tr>
+                    }
+                           
+                           
+                        
+                        
+                    
+            
+            </tbody>
+        </table>
+    </div>
+</div>
